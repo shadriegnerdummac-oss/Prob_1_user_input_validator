@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33110.190
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Prob_1_user_input_validator", "Prob_1_user_input_validator\Prob_1_user_input_validator.vbproj", "{17DAF754-8287-472C-98DF-98DF2B763E0B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{17DAF754-8287-472C-98DF-98DF2B763E0B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{17DAF754-8287-472C-98DF-98DF2B763E0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{17DAF754-8287-472C-98DF-98DF2B763E0B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{17DAF754-8287-472C-98DF-98DF2B763E0B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F122CA94-8F0A-49E0-83EA-1867C15A7E00}
+	EndGlobalSection
+EndGlobal
